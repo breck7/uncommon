@@ -1,8 +1,8 @@
 title uncommonApp — one application for every accelerator
 description Fill out one form to apply to the top startup accelerators in the world. Edit it as a form or as one plain-text Scroll document. Everything lives in the URL, so share the link to collaborate.
 keywords accelerator application, Y Combinator, Techstars, 500 Global, Antler, Entrepreneur First, Blue Startups, Elemental, startup, one textarea, Scroll
-baseUrl https://knowbooks.com/s/uncommonApp/
-canonicalUrl https://knowbooks.com/s/uncommonApp/
+baseUrl https://uncommon.breck.lol
+canonicalUrl https://uncommon.breck.lol/
 openGraphImage og.png
 favicon favicon.svg
 permalink index.html
@@ -43,7 +43,7 @@ main
  section
   addClass hero
   h1 One application. Every accelerator.
-  <p class="hype">Free as in freedom<i>✦</i><a href="https://github.com/breck7/knowbooks.com/tree/main/s/uncommonApp" target="_blank" rel="noopener">Open source</a><i>✦</i>Public domain<i>✦</i>Zero tracking<i>✦</i>Runs offline</p>
+  <p class="hype">Free as in freedom<i>✦</i><a href="https://github.com/breck7/uncommon/" target="_blank" rel="noopener">Open source</a><i>✦</i>Public domain<i>✦</i>Zero tracking<i>✦</i>Runs offline</p>
   a ▶ Watch the explainer video
    href https://x.com/breckyunits/status/2116584615033135447
    target _blank
@@ -102,7 +102,7 @@ aside
 
 footer
  a Source ↗
-  href https://github.com/breck7/knowbooks.com/tree/main/s/uncommonApp
+  href https://github.com/breck7/uncommon
  span ·
  a More free software
   href ../index.html
