@@ -803,6 +803,129 @@ type equity
 amount 0.75
 asks name email linkedin location company oneLiner stage problem edge progress competitors funding deck vision incorporated links
 
+id weekendfund
+firm Weekend Fund
+x weekendfund
+applyUrl https://weekend.fund
+applyEmail team@weekend.fund
+basedIn San Francisco, CA, USA
+invests $250k–$500k pre-seed/seed
+short $250k–$500k · SF
+city SF
+state CA
+type equity
+amount 0.5
+asks name email company url oneLiner founders
+
+id 1517fund
+firm 1517 Fund
+x 1517fund
+applyUrl https://1517fund.com
+applyEmail hello@1517fund.com
+basedIn Telluride, CO, USA
+invests $50k–$1M pre-seed
+short $50k–$1M · Telluride, CO
+city Telluride
+state CO
+type equity
+amount 1
+asks name email company url oneLiner founders
+
+id villageglobal
+firm Village Global
+x villageglobal
+applyUrl https://villageglobal.com/velocity/apply
+applyEmail pitch@villageglobal.com
+basedIn San Francisco, CA, USA
+invests Up to $1M pre-seed
+short $1M · SF
+city SF
+state CA
+type equity
+amount 1
+asks name email company url oneLiner founders
+
+id heavybit
+firm Heavybit
+x heavybit
+applyUrl https://heavybit.typeform.com/to/tP7Lh7
+applyEmail apply@heavybit.com
+basedIn San Francisco, CA, USA
+invests $500k–$5M enterprise infra/devtools
+short $500k–$5M · SF
+city SF
+state CA
+type equity
+amount 5
+asks name email company url oneLiner founders
+
+id betaboom
+firm Beta Boom
+x betaboom
+applyUrl https://betaboom.com/apply
+applyEmail team@betaboom.com
+basedIn USA
+invests $500k–$1M pre-seed (no referral boost)
+short $500k–$1M · USA
+state US
+type equity
+amount 1
+asks name email company url oneLiner founders
+
+id 1984ventures
+firm 1984 Ventures
+x 1984Ventures
+applyUrl https://1984.vc/apply
+applyEmail team@1984.vc
+basedIn San Francisco, CA, USA
+invests $1M to lead $2–3M pre-seed
+short $1M · SF
+city SF
+state CA
+type equity
+amount 1
+asks name email company url oneLiner founders
+
+id focalvc
+firm Focal
+x focal_vc
+applyUrl https://focal.vc
+applyEmail hello@focal.vc
+basedIn San Francisco, CA, USA
+invests $500k–$1.5M pre-seed US/Canada
+short $500k–$1.5M · SF
+city SF
+state CA
+type equity
+amount 1.5
+asks name email company url oneLiner founders
+
+id conneticvc
+firm Connetic Ventures
+x conneticVC
+applyUrl https://conneticventures.com
+applyEmail apply@conneticventures.com
+basedIn Kentucky, USA
+invests $250k–$500k pre-seed/seed
+short $250k–$500k · Kentucky
+state KY
+type equity
+amount 0.5
+asks name email company url oneLiner founders
+
+id sidecut
+firm Sidecut Ventures
+x sidecutvc
+applyUrl https://sidecut.vc/pitch-us
+applyEmail pitch@sidecut.vc
+basedIn USA
+invests $100k–$500k pre-seed
+short $100k–$500k · USA
+state US
+type equity
+amount 0.5
+asks name email company url oneLiner founders
+
 // Questions
 
 id name
