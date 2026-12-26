@@ -907,6 +907,22 @@
     "amount": "0.5"
   },
   {
+    "id": "substance",
+    "type": "equity",
+    "x": "substancefund",
+    "asks": "name email linkedin location company url oneLiner stage problem make founders edge progress whyYou funding ask",
+    "firm": "Substance",
+    "applyUrl": "https://substance.fund/apply",
+    "applyEmail": "contact@substance.fund",
+    "basedIn": "San Francisco, CA, USA (US only, SF focus)",
+    "funded": "0",
+    "invests": "$300k post-money SAFE at $5M cap (~6%); up to 12 months 1:1 hands-on partnership to validate and raise seed",
+    "short": "$300k · San Francisco",
+    "city": "SF",
+    "state": "CA",
+    "amount": "0.3"
+  },
+  {
     "id": "name",
     "ask": "Your full name",
     "field": "line"
