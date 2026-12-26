@@ -103,9 +103,6 @@ aside
 footer
  a Source ↗
   href https://github.com/breck7/uncommon
- span ·
- a More free software
-  href ../index.html
 
 css
  :root{--sage:#596d5f;--gold:#d9bc78;--ink:#1d2620;--paper:#f7f4ec;--line:#e2dccb}
