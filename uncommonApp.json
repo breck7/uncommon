@@ -923,6 +923,22 @@
     "amount": "0.3"
   },
   {
+    "id": "uncork",
+    "type": "equity",
+    "x": "uncorkcap",
+    "asks": "name email company url oneLiner founders progress funding deck",
+    "firm": "Uncork Capital",
+    "applyUrl": "https://uncorkcapital.com",
+    "applyEmail": "pitches@uncorkcapital.com",
+    "basedIn": "San Francisco, CA, USA",
+    "funded": "290",
+    "invests": "~$3–5M seed checks, often first major/lead; seed-only 20+ yrs, 290+ cos, $60B+ EV",
+    "short": "$3–5M · San Francisco",
+    "city": "SF",
+    "state": "CA",
+    "amount": "5"
+  },
+  {
     "id": "name",
     "ask": "Your full name",
     "field": "line"

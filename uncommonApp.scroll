@@ -941,6 +941,21 @@ type equity
 amount 0.3
 asks name email linkedin location company url oneLiner stage problem make founders edge progress whyYou funding ask
 
+id uncork
+firm Uncork Capital
+funded 290
+x uncorkcap
+applyUrl https://uncorkcapital.com
+applyEmail pitches@uncorkcapital.com
+basedIn San Francisco, CA, USA
+invests ~$3–5M seed checks, often first major/lead; seed-only 20+ yrs, 290+ cos, $60B+ EV
+short $3–5M · San Francisco
+city SF
+state CA
+type equity
+amount 5
+asks name email company url oneLiner founders progress funding deck
+
 // Questions
 
 id name
