@@ -956,6 +956,83 @@ type equity
 amount 5
 asks name email company url oneLiner founders progress funding deck
 
+id imaginecup
+firm Microsoft Imagine Cup
+x MSFTImagine
+applyUrl https://imaginecup.microsoft.com/en-us
+applyEmail imagine@microsoft.com
+basedIn Global (Microsoft for Startups)
+invests $250k cash prize + $1M in startup credits for the champion, zero equity. Registered software startups founded on or after Nov 2, 2024 using Azure. Deadline Feb 28, 2027.
+short $250k + $1M credits · Global
+city Global
+type prize
+amount 0.25
+asks name email location company url oneLiner make founders progress funding companyHistory technical deck
+
+id liveability
+firm The Liveability Challenge
+x ecobusinesscom
+applyUrl https://www.theliveabilitychallenge.org/participate
+applyEmail tlc@eco-business.com
+basedIn Singapore (Temasek Foundation and Eco-Business; global applicants)
+invests S$1M grant each for the top three solutions in decarbonisation, cooling and oceans. TRL 6+ projects for Singapore and tropical cities. Deadline Feb 12, 2027.
+short S$1M grant · Singapore
+city Singapore
+state SG
+type grant
+amount 0.767
+asks name email location company url oneLiner stage problem make founders progress techInnovation techObjectives risks
+
+id ewc
+firm Entrepreneurship World Cup
+x ewc_global
+applyUrl https://entrepreneurshipworldcup.com/apply-form/
+applyEmail info@entrepreneurshipworldcup.com
+basedIn Global (co-hosted by Global Entrepreneurship Network and Monsha'at; finals in Riyadh)
+invests Up to $200k equity-free cash prize ($1M total prize pool). Idea, early and growth stage startups worldwide. Deadline May 31, 2027.
+short Up to $200k · Global
+city Global
+type prize
+amount 0.2
+asks name email location company url oneLiner stage problem make founders progress competitors funding deck
+
+id sageimpact
+firm Sage Impact Entrepreneurship (Village Capital)
+x villagecapital
+applyUrl https://vilcap.com/programs/sage-impact-entrepreneurship-united-states-2027
+applyEmail yireth.villaverde@vilcap.com
+basedIn Washington, DC, USA (Village Capital; US and European cohorts)
+invests $10k–$50k grants for core cohort startups, zero equity; refundable $500 program deposit. Impact-led SMB software in the US and selected European countries (separate regional applications). Deadline Jan 15, 2027.
+short Up to $50k · US & Europe
+type grant
+amount 0.05
+asks name email location company url oneLiner stage problem make founders progress marketValidation funding broaderImpacts deck
+
+id nlnet
+firm NLnet Foundation
+x NLnetFDN
+applyUrl https://nlnet.nl/funding/
+applyEmail m.leenaars@nlnet.nl
+basedIn Amsterdam, Netherlands (funds open internet projects)
+invests €5k–€50k cost-recovery grants for free and open source projects; EU-supported funds require a strong European dimension. Deadline Jan 3, 2027, then the 3rd of every odd month.
+short Up to €50k · Amsterdam
+city Amsterdam
+type grant
+amount 0.053
+asks name email location company url oneLiner problem make founders progress money ask risks technical timeline
+
+id tef
+firm Tony Elumelu Foundation
+x TonyElumeluFDN
+applyUrl https://tefconnect.com
+applyEmail enquiries@tonyelumelufoundation.org
+basedIn Africa
+invests $5k seed capital that does not need to be repaid, awarded after training and mentorship. African founders aged 18+ living in Africa; idea or business no older than 5 years. Opens Jan 1, 2027; deadline Mar 1, 2027.
+short $5k · Africa
+type grant
+amount 0.005
+asks name email location company url oneLiner stage problem make founders progress money whyYou businessPlan
+
 // Questions
 
 id name
