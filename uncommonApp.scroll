@@ -1033,6 +1033,20 @@ type grant
 amount 0.005
 asks name email location company url oneLiner stage problem make founders progress money whyYou businessPlan
 
+id basis
+firm Basis Fellowship
+funded 2
+x markkhrapko
+applyUrl https://basisfellowship.org/apply
+applyEmail basis@orbit.engineering
+basedIn Global (funded personally and through Orbit)
+invests $50k grant, zero equity, no reporting. Always open; fellows named on a rolling basis. Discretionary $3k for great applications not selected for the cohort.
+short $50k grant · Global
+city Global
+type grant
+amount 0.05
+asks name email phone linkedin location schoolWork links edge obsessed ideas vision story
+
 // Questions
 
 id name

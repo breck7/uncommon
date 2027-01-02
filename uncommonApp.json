@@ -1022,6 +1022,21 @@
     "amount": "0.005"
   },
   {
+    "id": "basis",
+    "type": "grant",
+    "x": "markkhrapko",
+    "asks": "name email phone linkedin location schoolWork links edge obsessed ideas vision story",
+    "firm": "Basis Fellowship",
+    "applyUrl": "https://basisfellowship.org/apply",
+    "applyEmail": "basis@orbit.engineering",
+    "basedIn": "Global (funded personally and through Orbit)",
+    "funded": "2",
+    "invests": "$50k grant, zero equity, no reporting. Always open; fellows named on a rolling basis. Discretionary $3k for great applications not selected for the cohort.",
+    "short": "$50k grant · Global",
+    "city": "Global",
+    "amount": "0.05"
+  },
+  {
     "id": "name",
     "ask": "Your full name",
     "field": "line"
